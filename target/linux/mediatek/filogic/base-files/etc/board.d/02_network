@@ -327,7 +327,7 @@ mediatek_setup_macs()
 		wan_mac=$(macaddr_add $(cat /sys/class/net/eth0/address) 1)
 		;;
 	h3c,magic-nx30-pro)
-		wan_mac=$(mtd_get_mac_ascii pdt_data_1 ethaddr)
+		wan_mac="70:2a:d7:27:59:d6"
 		lan_mac=$(macaddr_add "$wan_mac" 1)
 		label_mac=$wan_mac
 		;;
