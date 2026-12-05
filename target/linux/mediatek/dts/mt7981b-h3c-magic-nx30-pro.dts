@@ -161,13 +161,6 @@
 					};
 				};
 			};
-
-			/* yaffs partition */
-			partition@4580000 {
-				label = "pdt_data";
-				reg = <0x4580000 0x0600000>;
-				read-only;
-			};
 		};
 	};
 };
